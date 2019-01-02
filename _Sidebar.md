@@ -1,1 +1,1 @@
-* [MAUMAL](https://dxkite.cn/suda-manual/)
+* [参考手册](https://dxkite.cn/suda-manual/)
