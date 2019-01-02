@@ -1,1 +1,1 @@
-* [项目说明](Home.md)
+* [MAUMAL](https://dxkite.cn/suda-manual/)
