@@ -56,3 +56,7 @@ class SimpleResponse implements RequestProcessor
 - `suda\framework\Response` 对响应的封装，避免直接输出，规格化输出响应
 
 其中，如果 `onRequest` 包含返回值，则会托管到 `suda\framework\Response` 的内容包装器进行包装输出，如返回数组格式会被包装成JSON响应
+> 说明： 语句 `$application->getTemplate('simple', $request)` 含义为获取 `simple` 资源，这里为获取 `simple` 模板，由于没有指定全部的信息，suda会尝试自动推导为 `suda/welcome:1.0:simple` 模板，即为 `suda/welcome` 的 `1.0` 版本下的模板文件 `simple.tpl.html`
+## 引用路由
+
+路由的引用同样采用模块资源标识来应用，如可以使用 `welcome:index` 表示  `index` 路由。 
