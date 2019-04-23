@@ -23,3 +23,5 @@ php -S 127.0.0.1:8080
 ```
 
 即可运行项目，访问网页 http://127.0.0.1:8080/ 即可查看网站运行效果
+
+![](https://ww2.sinaimg.cn/large/005BYqpggy1g2cnj5mlmnj30nb0akjrd.jpg)
