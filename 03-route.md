@@ -52,7 +52,7 @@ class SimpleResponse implements RequestProcessor
 该处理器中 `onRequest` 为**请求处理**的时候会被回调的函数，框架会构造如下类作为参数：
 
 - `suda\application\Application` 应用类，包含了当前模块信息和各种环境信息
-- `suda\framework\Request` 对PHP请求的封装，包括了各种请求的信息和参数
+- `suda\framework\Request` 对请求的封装，包括了各种请求的信息和参数
 - `suda\framework\Response` 对响应的封装，避免直接输出，规格化输出响应
 
 其中，如果 `onRequest` 包含返回值，则会托管到 `suda\framework\Response` 的内容包装器进行包装输出，如返回数组格式会被包装成JSON响应
